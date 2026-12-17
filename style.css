@@ -78,6 +78,28 @@ a:focus-visible {
   backdrop-filter: blur(15px);
   border-bottom: 1px solid rgba(200, 255, 46, 0.14);
 }
+/* HIRE ME BUTTON */
+
+.hire-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 24px;
+  border-radius: 50px;
+  background: var(--lime);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.hire-btn:hover {
+  background: white;
+  color: var(--ink);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 20px #c8ff2e55;
+}
 
 .logo {
   font-family: "Anton", sans-serif;
